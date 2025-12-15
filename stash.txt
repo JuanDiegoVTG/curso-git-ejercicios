@@ -1,1 +1,2 @@
 "Cambios temporales con git stash" 
+"Cambio sin commit" 
